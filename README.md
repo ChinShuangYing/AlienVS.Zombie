@@ -16,8 +16,6 @@ The user will control Alien, represented by A. The goal of the game is to maneuv
 
 There are different objects that can be interacted with in-game. There are arrows, represented by ^, v, <, and >, that can change the direction in which Alien is moving. There are health packs, represented by h, which replenish Alien's health. There are pods, represented by p, which instantly inflict 10 damage to the closest Zombie when hit by Alien. There are rocks, represented by r, which hide a random game object (arrow, health, or pod) beneath it that are revealed when the rock is hit by Alien. 
 
-Please DO NOT change the Progress Log below. Leave it as it is.
-
 ## Progress Log
 
 - [Part 1](PART1.md)
@@ -27,5 +25,3 @@ Please DO NOT change the Progress Log below. Leave it as it is.
 
 - Ashley Sim Ci Hui
 - Chin Shuang Ying
-
-
